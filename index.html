@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DISCUSSION DESK — clear, balanced updates and public-interest discussions from Kenya and around the world.">
+  <meta name="theme-color" content="#10243a">
+  <title>DISCUSSION DESK | News, Issues & Ideas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topline"><div class="wrap top-inner"><span>KENYA • CURRENT AFFAIRS • PUBLIC INTEREST</span><span id="today"></span></div></div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#" aria-label="Discussion Desk home"><span class="brand-mark">DD</span><span><strong>DISCUSSION DESK</strong><small>News. Issues. Ideas.</small></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+      <nav id="mainNav">
+        <a href="#latest">Latest</a><a href="#topics">Topics</a><a href="#about">About</a><a href="#contact">Contact</a>
+        <a class="nav-facebook" id="facebookLink" href="#" target="_blank" rel="noopener">Facebook ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">INFORM • QUESTION • DISCUSS</p>
+          <h1>Stay informed.<br><em>Join the discussion.</em></h1>
+          <p>Independent-minded coverage of the issues shaping Kenya and the wider world. Clear updates, useful context and space for respectful debate.</p>
+          <a class="button" href="#latest">Explore the latest <span>→</span></a>
+        </div>
+        <div class="hero-panel">
+          <div class="panel-label">THE DISCUSSION DESK</div>
+          <div class="panel-rule"></div>
+          <p class="panel-quote">“Good conversations begin with reliable information and thoughtful questions.”</p>
+          <span class="panel-small">KENYA & BEYOND</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="ticker"><div class="wrap ticker-inner"><strong>OUR FOCUS</strong><span>Politics & Governance</span><i>•</i><span>Economy & Cost of Living</span><i>•</i><span>Education & Jobs</span><i>•</i><span>Health & Society</span></div></section>
+
+    <section class="section wrap" id="latest">
+      <div class="section-heading"><div><p class="eyebrow">WHAT'S HAPPENING</p><h2>Latest stories</h2></div><p class="section-note">Add verified updates and your own reporting here.</p></div>
+      <div class="tools">
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="All">All</button>
+          <button class="filter" data-filter="Politics">Politics</button>
+          <button class="filter" data-filter="Economy">Economy</button>
+          <button class="filter" data-filter="Education">Education</button>
+          <button class="filter" data-filter="Health">Health</button>
+          <button class="filter" data-filter="International">International</button>
+        </div>
+        <input id="searchInput" type="search" placeholder="Search stories…" aria-label="Search stories">
+      </div>
+      <div class="story-grid" id="storyGrid"></div>
+      <p class="editor-hint">EDITOR NOTE: Replace these starter cards with verified articles before publishing. Do not present placeholders as news.</p>
+    </section>
+
+    <section class="topics" id="topics"><div class="wrap">
+      <p class="eyebrow">FOLLOW THE ISSUES</p><h2>Explore our coverage</h2>
+      <div class="topic-grid">
+        <a href="#latest" data-topic="Politics"><span>01</span><strong>Politics & Governance</strong><small>Leadership, policy and accountability</small></a>
+        <a href="#latest" data-topic="Economy"><span>02</span><strong>Economy & Cost of Living</strong><small>Business, prices and livelihoods</small></a>
+        <a href="#latest" data-topic="Education"><span>03</span><strong>Education & Employment</strong><small>Learning, skills and opportunities</small></a>
+        <a href="#latest" data-topic="Health"><span>04</span><strong>Health & Social Issues</strong><small>Public health and community matters</small></a>
+        <a href="#latest" data-topic="International"><span>05</span><strong>International</strong><small>Stories and developments beyond Kenya</small></a>
+      </div>
+    </div></section>
+
+    <section class="about-section wrap" id="about">
+      <div><p class="eyebrow">WHO WE ARE</p><h2>A place for informed conversation.</h2></div>
+      <div class="about-copy"><p><strong>DISCUSSION DESK</strong> is a public-interest news and discussion platform focused on Kenya and international developments.</p><p>Our aim is to share clear, timely information, explain why important issues matter and encourage respectful discussion among readers.</p><p class="principle">Accuracy first. Fairness always. Respectful debate.</p></div>
+    </section>
+
+    <section class="join-section" id="contact"><div class="wrap join-inner">
+      <div><p class="eyebrow">BE PART OF THE CONVERSATION</p><h2>Follow the discussion.</h2><p>Get updates, share your views and take part in constructive conversations.</p></div>
+      <div class="join-actions"><a class="button button-light" id="facebookCta" href="#" target="_blank" rel="noopener">Visit our Facebook Page ↗</a><a class="email-link" href="mailto:YOUR_EMAIL@example.com">Contact the editor</a></div>
+    </div></section>
+  </main>
+
+  <footer><div class="wrap footer-inner"><a class="footer-brand" href="#">DISCUSSION DESK</a><span>© <span id="year"></span> DISCUSSION DESK. All rights reserved.</span><span>Inform • Question • Discuss</span></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
